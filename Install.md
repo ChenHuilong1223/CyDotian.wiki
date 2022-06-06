@@ -12,6 +12,9 @@ cd ./bin; make; cd ../
 
 # If you see the output below, the installation was successful.
 gcc -g -std=c99 bpRepeatScan.c -o bpRepeatScan
+
 gcc -g -std=c99 aaRepeatScan.c -o aaRepeatScan
+
 gcc -g -std=c99 slidingWindow.c -o slidingWindow
+
 
