@@ -1,23 +1,33 @@
-# Documentation
-
-The online documentation is located at the [[GitHub Wiki](https://github.com/ChenHuilong1223/CyDotian/wiki)](https://github.com/ChenHuilong1223/CyDotian/wiki).
-Open a terminal and follow the steps below to enter the command.
+##### Open a terminal and follow the steps below to enter the command.
 
 mkdir ~/CyDotian # or any directory of your choice.
 
 cd ~/CyDotian
 
-# Put “CyDotian_Linux_Source_Code_V1.0.zip” into the newly created folder “CyDotian”.
+##### Manually download the "CyDotian" package
 
-unzip CyDotian_Linux_Source_Code_V1.0.zip
+![image-20220801191256236](C:\Users\DELL\AppData\Roaming\Typora\typora-user-images\image-20220801191256236.png)
 
-cd ./bin; make; cd ../
+##### Put "CyDotian.zip" into the newly created folder "CyDotian".  Then enter the following command.
 
-# If you see the output below, the installation was successful.
+chmod 775 CyDotian-main.zip
+
+unzip CyDotian-main.zip
+
+cd CyDotian-main
+
+make
+
+##### Or, if your server is available, you can use the following command. Instead of downloading it manually.
+
+git clone https://github.com/ChenHuilong1223/CyDotian.git
+
+cd CyDotian
+
+make
+
+##### If you see the following result output in the terminal, the installation is successful.
+
 gcc -g -std=c99 bpRepeatScan.c -o bpRepeatScan
 
 gcc -g -std=c99 aaRepeatScan.c -o aaRepeatScan
-
-gcc -g -std=c99 slidingWindow.c -o slidingWindow
-
-
