@@ -6,7 +6,7 @@ cd ~/CyDotian
 
 ##### Manually download the "CyDotian" package
 
-![image-20220801191256236](C:\Users\DELL\AppData\Roaming\Typora\typora-user-images\image-20220801191256236.png)
+![2022-08-01_190940](https://user-images.githubusercontent.com/77657266/182144573-00912434-04b3-4804-a179-76d02fc5de16.jpg)
 
 ##### Put "CyDotian.zip" into the newly created folder "CyDotian".  Then enter the following command.
 
