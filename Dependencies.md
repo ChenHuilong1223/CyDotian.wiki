@@ -1,1 +1,1 @@
-GCC, Python3, and Shell
+GCC and Python
