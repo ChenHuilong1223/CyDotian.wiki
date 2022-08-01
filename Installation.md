@@ -1,4 +1,7 @@
-# Open a terminal and follow the steps below to enter the command.
+# Documentation
+
+The online documentation is located at the [[GitHub Wiki](https://github.com/ChenHuilong1223/CyDotian/wiki)](https://github.com/ChenHuilong1223/CyDotian/wiki).
+Open a terminal and follow the steps below to enter the command.
 
 mkdir ~/CyDotian # or any directory of your choice.
 
