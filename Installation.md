@@ -6,7 +6,7 @@ $ mkdir ~/CyDotian # or any directory of your choice.
 $ cd ~/CyDotian
 ```
 
-###### Manually download the [["CyDotian" package](https://github.com/ChenHuilong1223/CyDotian)](
+###### Manually download the ["CyDotian" package](https://github.com/ChenHuilong1223/CyDotian)]
 
 ![2022-08-01_190940](https://user-images.githubusercontent.com/77657266/182195228-6585dc18-72c8-4335-a721-f99265c534fa.jpg)
 
