@@ -414,6 +414,38 @@ $ python3 1.7_batch_run_CyDotian_in_pairwise_comparison_mode.py -c CyDotian.conf
 
 ​	The program running time: *hour(s) *minute(s) *second(s).
 
+##### 9. Batch extraction of similar sequences of two sequences
+
+- Command
+
+```shell
+$ python3 1.8_batch_extract_repeat_sequences_in_pairwise_comparison_mode.py -l 10 -r pairwise_comparison_result -s1 ./test_DNA/CyDotian_example_DNA.fasta -s2 ./test_DNA/Ath_example_DNA2.fasta
+```
+
+| Parameters | Descriptions                                                 |
+| ---------- | ------------------------------------------------------------ |
+| -l         | Input a similar sequence length threshold, i.e. the minimum similar sequence length you want to analyze |
+| -r         | Input the path to the results folder generated from step 8   |
+| -s1        | Enter the path to the fasta format file from step 8 in the vertical direction of the dot plot |
+| -s2        | Enter the path to the fasta format file from step 8 in the horizontal direction of the dot plot |
+| -h         | Show this help message                                       |
+
+###### If you see the following message in your terminal, your program has finished running correctly.
+
+​	Congratulations, the script worked and finished successfully!
+​	The program running time: *hour(s) *minute(s) *second(s).
+
+**User Notice:** 
+
+​	The script will automatically create a folder called "positions_original_similar_sequences" in the directory "pairwise_comparison_result".
+
+​	Be sure to provide the corresponding subset name file and the target fasta format file.
+
+​	The names of the two compared sequences are concatenated into one result name using "VS", the left one representing the vertical sequence name and the right one representing the horizontal sequence name.
+
+​	All result files are interpreted as above.
+
+
 **User Notice:** 
 
 ​	The script will automatically create the folder directory specified after the -o parameter.
