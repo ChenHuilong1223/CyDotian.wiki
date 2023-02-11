@@ -414,6 +414,18 @@ $ python3 1.7_batch_run_CyDotian_in_pairwise_comparison_mode.py -c CyDotian.conf
 
 ​	The program running time: *hour(s) *minute(s) *second(s).
 
+**User Notice:** 
+
+​	The script will automatically create the folder directory specified after the -o parameter.
+
+​	Be sure to provide the corresponding subset name file and the target fasta format file.
+
+​	A total of two folders named "positions_original" and "positions_original_dotplots" will be created in the results folder. All position results will be placed in the "positions_original" folder and all dotplot results will be placed in the "positions_original_dotplots" folder.
+
+​	The names of the two compared sequences are concatenated into one result name using "VS", the left one representing the vertical sequence name and the right one representing the horizontal sequence name
+
+​	All result files are interpreted as above.
+
 ##### 9. Batch extraction of similar sequences of two sequences
 
 - Command
@@ -445,15 +457,11 @@ $ python3 1.8_batch_extract_repeat_sequences_in_pairwise_comparison_mode.py -l 1
 
 ​	All result files are interpreted as above.
 
+**Note:**
 
-**User Notice:** 
+If the user sees the following output statement: "Congratulations, the script worked and finished successfully!", it means that all of the user's sequences were successfully analysed.
 
-​	The script will automatically create the folder directory specified after the -o parameter.
+If the user sees the following output statement: "Sadly, the script did not complete properly, please check the output log, resolve the problem, and try again!", the user has failed some or all of the sequence analysis. At this time, you can view the output message "If a successful ID appears in 'failure_sequences.txt', the number result after deleting the position file corresponding to this ID is: 
+ This fasta file with [number] sequences has a total of [number] failures and [number] successes this time!", if the sum of the number of failed sequences and the number of successful sequences is equal to the total number of sequences entered by the user. Then the output of the user is normal. On the contrary, it is not normal.
 
-​	Be sure to provide the corresponding subset name file and the target fasta format file.
-
-​	A total of two folders named "positions_original" and "positions_original_dotplots" will be created in the results folder. All position results will be placed in the "positions_original" folder and all dotplot results will be placed in the "positions_original_dotplots" folder.
-
-​	The names of the two compared sequences are concatenated into one result name using "VS", the left one representing the vertical sequence name and the right one representing the horizontal sequence name
-
-​	All result files are interpreted as above.
+In any case, as long as the last line of the output information is "The program running time: [number]hour(s) [number]minute(s) [number]second(s).", it means that the Python script run by the user has been executed normally.
