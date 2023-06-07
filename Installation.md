@@ -34,7 +34,7 @@ $ cd CyDotian
 $ make
 ```
 
-###### If you see the following result output in the terminal, the installation is successful.
+###### If you see the following result output in the terminal, the installation is successful. Installation time is theoretically instantaneous.
 
 gcc -g -std=c99 bpRepeatScan.c -o bpRepeatScan
 
