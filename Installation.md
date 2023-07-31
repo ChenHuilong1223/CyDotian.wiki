@@ -39,3 +39,5 @@ $ make
 gcc -g -std=c99 bpRepeatScan.c -o bpRepeatScan
 
 gcc -g -std=c99 aaRepeatScan.c -o aaRepeatScan
+
+gcc -g -std=c99 slidingWindow.c -o slidingWindow
