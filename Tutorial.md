@@ -456,27 +456,29 @@ $ python3 1.8_batch_extract_repeat_sequences_in_pairwise_comparison_mode.py -l 1
 ​	The names of the two compared sequences are concatenated into one result name using "VS", the left one representing the vertical sequence name and the right one representing the horizontal sequence name.
 
 ​	All result files are interpreted as above.
-10. **Batch execution consistent with the results of MUMmer's repeat-match**
+##### 10. **Batch execution consistent with the results of MUMmer's repeat-match**
 
-    To achieve exactly the same results as MUMer's repeat-match and batch-processing them, the steps are the same as those for running the CyDotian algorithm in batch.
+​	To achieve exactly the same results as MUMer's repeat-match and batch-processing them, the steps are the same as those for running the CyDotian algorithm in batch.
 
-    You simply need to use “CyDotian_exact_match.config” instead of “CyDotian.config” and set the parameters in that configuration file. Since MUMmer's repeat-match algorithm only recognizes perfect repeats, the key parameter is repeatLen.
+​	You simply need to use “CyDotian_exact_match.config” instead of “CyDotian.config” and set the parameters in that configuration file. Since MUMmer's repeat-match algorithm only recognizes perfect repeats, the key parameter is repeatLen.
 
-    And replace the script "1.1_batch_run_CyDotian.py" with "2.1_batch_run_CyDotian_exact_match.py".
+​	And replace the script "1.1_batch_run_CyDotian.py" with "2.1_batch_run_CyDotian_exact_match.py".
 
-    For batch analysis of comparisons between two different sequences, replace “1.7_batch_run_CyDotian_in_pairwise_comparison_mode.py” with “2.7_batch_run_CyDotian_exact_match_in_pairwise_comparison_mode.py”.
+​	For batch analysis of comparisons between two different sequences, replace “1.7_batch_run_CyDotian_in_pairwise_comparison_mode.py” with “2.7_batch_run_CyDotian_exact_match_in_pairwise_comparison_mode.py”.
 
-11. **Batch processing of biological sequences via sliding window approach**
+##### **11. Batch processing of biological sequences via sliding window approach**
 
-    To realize the batch for sequence comparison through the sliding window principle, the operation steps are the same as the batch run CyDotian algorithm steps.
+​	To realize the batch for sequence comparison through the sliding window principle, the operation steps are the same as the batch run CyDotian algorithm steps.
 
-    You simply need to use "CyDotian_sliding_window.config" instead of "CyDotian.config" and set the parameters in that configuration file. The key parameters are ideSimThr and windowSize depending on the sliding window reason.
+​	You simply need to use "CyDotian_sliding_window.config" instead of "CyDotian.config" and set the parameters in that configuration file. The key parameters are ideSimThr and windowSize depending on the sliding window reason.
 
-    And replace script "1.1_batch_run_CyDotian.py" with "3.1_batch_run_CyDotian_sliding_window.py" and "1.2_batch_run_draw_dotplot.py" with "3.3_batch_run_draw_dotplot_sliding_window.py".
+​	And replace script "1.1_batch_run_CyDotian.py" with "3.1_batch_run_CyDotian_sliding_window.py" and "1.2_batch_run_draw_dotplot.py" with "3.3_batch_run_draw_dotplot_sliding_window.py".
 
-    For "1.3_batch_run_draw_depth_plot.py", "1.4_batch_run_output_repeat_density.py", "1.5_batch_ extract_repeat_sequences.py" and, "1.8_batch_extract_repeat_sequences_in_pairwise_comparison_mode.py ", are not available in this mode.
+​	For "1.3_batch_run_draw_depth_plot.py", "1.4_batch_run_output_repeat_density.py", "1.5_batch_ extract_repeat_sequences.py" and, "1.8_batch_extract_repeat_sequences_in_pairwise_comparison_mode.py ", are not available in this mode.
 
-    For batch analysis of comparison between two different sequences, use "3.2_batch_run_CyDotian_sliding_window_in_pairwise_comparison_mode.py" instead of " 1.7_batch_run_CyDotian_in_pairwise_comparison_mode.py".
+​	For batch analysis of comparison between two different sequences, use "3.2_batch_run_CyDotian_sliding_window_in_pairwise_comparison_mode.py" instead of " 1.7_batch_run_CyDotian_in_pairwise_comparison_mode.py".
+
+
 
 **Note:**
 
@@ -486,3 +488,6 @@ If the user sees the following output statement: "Sadly, the script did not comp
  This fasta file with [number] sequences has a total of [number] failures and [number] successes this time!", if the sum of the number of failed sequences and the number of successful sequences is equal to the total number of sequences entered by the user. Then the output of the user is normal. On the contrary, it is not normal.
 
 In any case, as long as the last line of the output information is "The program running time: [number]hour(s) [number]minute(s) [number]second(s).", it means that the Python script run by the user has been executed normally.
+
+
+
