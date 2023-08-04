@@ -20,7 +20,7 @@ In the study of PME genes [4], Type-1 PME genes of foxtail millet were found tha
 
 ![image](https://user-images.githubusercontent.com/77657266/182612395-dbde6cd8-6c87-40b3-bc0f-6721c96ec59b.png)
 
-However, tools such as Dotter and Dotlet [5] are visualisation tools for sequence alignment based on the traditional principle of sliding window de-noising, which gives an overall picture of the internal alignment of a sequence, but does not allow the exact location and number of internal repeats to be determined, so it is not possible to evaluate the internal repeats of a sequence statistically. Currently, the repeat-match tool in the MUMmer software [6] can meet this need. Unfortunately, the repeat-match tool is based on a suffix tree data structure by simply finding identical substrings. As a result, the internal repeat fragments identified are exact matches, with no mismatches in between. Clearly, this is not consistent with the variable nature of biological sequences in nature. In theory, the software should allow for character mismatches (base mutations) between repetitive sequences so that the repetitive fragments reflect the true repetition within the sequence. Therefore, based on this background of lack of algorithms and tools, we have developed this research project to focus on implementing an algorithm and tool that can identify the location and number of all repetitive sequences within biological sequences that may have base mutations.
+All of the above studies have shown that it makes sense to study intragenic repeats. Here, we develop a toolkit specifically for analyzing intragenic repeats.
 
 References
 
