@@ -31,7 +31,3 @@ _[2] Sonnhammer E L, Durbin R. A dot-matrix program with dynamic threshold contr
 _[3] Ratnaparkhe M B, Wang X, Li J, et al. Comparative analysis of peanut NBS‐LRR gene clusters suggests evolutionary innovation among duplicated domains and erosion of gene microsynteny[J]. New Phytologist, 2011. [https://doi.org/10.1111/j.1469-8137.2011.03800.x](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/j.1469-8137.2011.03800.x)_
 
 _[4] Ge W, Chen H, Zhang Y, et al. Integrative genomics analysis of the ever-shrinking pectin methylesterase (PME) gene family in foxtail millet (Setaria italica)[J]. Functional Plant Biology, 2022. [https://doi.org/10.1071/FP21319](https://www.publish.csiro.au/fp/FP21319)_
-
-_[5] Junier T, Pagni M. Dotlet: diagonal plots in a web browser[J]. Bioinformatics, 2000. [https://doi.org/10.1093/bioinformatics/16.2.178](https://academic.oup.com/bioinformatics/article/16/2/178/232113?login=false)_
-
-_[6] Kurtz, S., Phillippy, A., Delcher, A.L. et al. Versatile and open software for comparing large genomes[J]. Genome Biology, 2004. [https://doi.org/10.1186/gb-2004-5-2-r12](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2004-5-2-r12)_
