@@ -10,6 +10,8 @@ $ cd ~/CyDotian
 
 ![2022-08-01_190940](https://user-images.githubusercontent.com/77657266/182195228-6585dc18-72c8-4335-a721-f99265c534fa.jpg)
 
+Or download directly from https://github.com/ChenHuilong1223/CyDotian/releases/download/V1.0/CyDotian-main.zip url.
+
 ###### Put "CyDotian.zip" into the newly created folder "CyDotian".  Then enter the following command.
 
 ```shell
