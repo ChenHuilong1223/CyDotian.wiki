@@ -40,7 +40,6 @@ Here we use the analysis of DNA sequences as an example:
 
 **User Notice:** 
 ​
-
 ​	Repeat type: directional——direct/forward repeat, inverted/reversed/mirror repeat; discrepancy——perfect repeat, degenerate repeat; length——long repeat, short repeat.
 
 ​	When the sequence is a DNA, the valid parameters are DNA_Matrix, mode, identityThr, and repeatLen.
