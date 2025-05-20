@@ -22,6 +22,8 @@ In the study of PME genes [4], Type-1 PME genes of foxtail millet were found tha
 
 All of the above studies have shown that it makes sense to study intragenic repeats. Here, we develop a toolkit specifically for analyzing intragenic repeats.
 
+Other very excellent related literature [5].
+
 References
 
 _[1] Wang X, Gowik U, Tang H, et al. Comparative genomic analysis of C4 photosynthetic pathway evolution in grasses[J]. Genome Biology, 2009. [https://doi.org/10.1186/gb-2009-10-6-r68](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2009-10-6-r68)_
@@ -31,3 +33,6 @@ _[2] Sonnhammer E L, Durbin R. A dot-matrix program with dynamic threshold contr
 _[3] Ratnaparkhe M B, Wang X, Li J, et al. Comparative analysis of peanut NBS‐LRR gene clusters suggests evolutionary innovation among duplicated domains and erosion of gene microsynteny[J]. New Phytologist, 2011. [https://doi.org/10.1111/j.1469-8137.2011.03800.x](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/j.1469-8137.2011.03800.x)_
 
 _[4] Ge W, Chen H, Zhang Y, et al. Integrative genomics analysis of the ever-shrinking pectin methylesterase (PME) gene family in foxtail millet (Setaria italica)[J]. Functional Plant Biology, 2022. [https://doi.org/10.1071/FP21319](https://www.publish.csiro.au/fp/FP21319)_
+
+_[5] Ge W, Chen H, Zhang Y, et al. Simple sequence repeats and their expansions: role in plant development, environmental response and adaptation[J]. New Phytologist, 2025. [https://doi.org/10.1071/FP21319](https://doi.org/10.1111/nph.70173)_
+
