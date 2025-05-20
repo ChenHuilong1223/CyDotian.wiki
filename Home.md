@@ -34,5 +34,5 @@ _[3] Ratnaparkhe M B, Wang X, Li J, et al. Comparative analysis of peanut NBS‐
 
 _[4] Ge W, Chen H, Zhang Y, et al. Integrative genomics analysis of the ever-shrinking pectin methylesterase (PME) gene family in foxtail millet (Setaria italica)[J]. Functional Plant Biology, 2022. [https://doi.org/10.1071/FP21319](https://www.publish.csiro.au/fp/FP21319)_
 
-_[5] Ge W, Chen H, Zhang Y, et al. Simple sequence repeats and their expansions: role in plant development, environmental response and adaptation[J]. New Phytologist, 2025. [https://doi.org/10.1071/FP21319](https://doi.org/10.1111/nph.70173)_
+_[5] Ge W, Chen H, Zhang Y, et al. Simple sequence repeats and their expansions: role in plant development, environmental response and adaptation[J]. New Phytologist, 2025. [https://doi.org/10.1111/nph.70173](https://doi.org/10.1111/nph.70173)_
 
